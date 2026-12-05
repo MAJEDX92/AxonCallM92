@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- خلية عصبية: جسم الخلية ومحور (Axon) ينقل الإشارة إلى نهايات خضراء -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E6FFFFFF"
+        android:strokeWidth="3.2"
+        android:pathData="M38,54m-9,0a9,9 0,1 1,18 0a9,9 0,1 1,-18 0" />
+    <path android:fillColor="#2BD67B" android:pathData="M38,54m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E6FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.2"
+        android:pathData="M47,54c6,-7 10,7 16,0s10,7 13,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#2BD67B"
+        android:strokeLineCap="round"
+        android:strokeWidth="3"
+        android:pathData="M76,54l6,-8M76,54l8,0M76,54l6,8" />
+    <path android:fillColor="#2BD67B" android:pathData="M82,46m-2.4,0a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path android:fillColor="#2BD67B" android:pathData="M84,54m-2.4,0a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path android:fillColor="#2BD67B" android:pathData="M82,62m-2.4,0a2.4,2.4 0,1 1,4.8 0a2.4,2.4 0,1 1,-4.8 0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#99FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4"
+        android:pathData="M31,47l-6,-6M30,58l-7,4M38,45l0,-8" />
+</vector>

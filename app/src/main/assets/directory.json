@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "note": "قائمة مبدئية مدمجة بالتطبيق. أضف الشركات والجهات والمحلات هنا: number بصيغة دولية بدون + (مثل 9665xxxxxxxx) أو الرقم المختصر كما هو.",
+  "entries": [
+    { "number": "911", "name": "الطوارئ الموحد", "type": "emergency" },
+    { "number": "999", "name": "الشرطة", "type": "emergency" },
+    { "number": "997", "name": "الهلال الأحمر - الإسعاف", "type": "emergency" },
+    { "number": "998", "name": "الدفاع المدني", "type": "emergency" },
+    { "number": "900", "name": "STC - خدمة العملاء", "type": "telecom" },
+    { "number": "1100", "name": "موبايلي - خدمة العملاء", "type": "telecom" },
+    { "number": "959", "name": "زين - خدمة العملاء", "type": "telecom" }
+  ]
+}
