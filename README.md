@@ -1,10 +1,10 @@
-# AxonCall M92
+# AxonCall
 
 **معرّف المتصل وحظر الإزعاج** — تطبيق أندرويد خفيف يعرض اسم المتصل من دليل الشركات والجهات والمحلات، ويسألك: *هل هذا فعلاً صاحب الرقم؟* لتصحّح الاسم بنفسك.
 
 ## ⬇️ تحميل
 
-**[حمّل أحدث نسخة (APK)](https://github.com/MAJEDX92/AxonCallM92/releases/latest/download/AxonCallM92.apk)**
+**[حمّل أحدث نسخة (APK)](https://github.com/MAJEDX92/AxonCallM92/releases/latest)**
 
 يتطلب أندرويد 10 أو أحدث.
 
@@ -17,11 +17,8 @@
 - ثيمات زجاجية: أسود، رمادي، أسود صافي، نيون، فاتح
 - واجهة عربية بسيطة بلا ازدحام
 
-## الرخصة
-
-GPL-3.0 — الكود مفتوح للقراءة والمساهمة، وأي نسخة معدّلة يجب أن تبقى مفتوحة المصدر وتذكر المصدر الأصلي.
-النسخة الرسمية موقّعة بمفتاح المطوّر، والنسخ المعدّلة لا تعمل بالتوقيع الرسمي.
+هذا المستودع لتحميل التطبيق فقط. النسخة الرسمية موقّعة بمفتاح المطوّر.
 
 ---
 
-**AxonCall M92** — smart caller ID & spam blocker for Android. Business/shop names, rename any number, glass themes. © MAJEDX92 · GPL-3.0
+**AxonCall** — smart caller ID & spam blocker for Android. © MAJEDX92
